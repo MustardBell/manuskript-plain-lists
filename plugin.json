@@ -8,6 +8,7 @@
   "author": "MustardBell",
   "homepage": "https://github.com/MustardBell/manuskript-plain-lists",
   "media_types": [
-    "text/markdown"
+    "text/markdown",
+    "text/html"
   ]
 }

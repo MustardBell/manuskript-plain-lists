@@ -53,9 +53,14 @@ different piece of work.
 
 ## Requires
 
-Manuskript with plugin API version 1 and the `html_augmentation` contribution
-kind. No capabilities are requested: the plugin reads nothing, writes nothing,
-and holds no state.
+Manuskript with plugin API version 1 and the `conversion_augmentation`
+contribution kind. No capabilities are requested: the plugin reads nothing,
+writes nothing, and holds no state.
+
+The route it augments — `text/markdown` to `text/html` — is declared in the
+contribution, not implied by the kind. The same mechanism would serve
+Markdown to BBCode or anything else; this addition simply only makes sense
+where python-markdown does the converting.
 
 ## Tests
 
