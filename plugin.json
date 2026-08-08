@@ -1,0 +1,13 @@
+{
+  "id": "manuskript.plain-lists",
+  "name": "Plain Lists",
+  "version": "1.0.0",
+  "api_version": 1,
+  "entry_point": "plugin:register",
+  "description": "Renders lists written the way people write them, with 1) markers, as real HTML lists.",
+  "author": "MustardBell",
+  "homepage": "https://github.com/MustardBell/manuskript-plain-lists",
+  "media_types": [
+    "text/markdown"
+  ]
+}
