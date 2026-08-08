@@ -5,7 +5,7 @@ from manuskript.plugins import (
     HtmlAugmentationContribution,
 )
 
-from lists import PlainLists
+from .lists import PlainLists
 
 
 def register(api):

@@ -8,7 +8,7 @@ to do this on its own and the plugin becomes unnecessary.
 
 import markdown
 
-from lists import PlainLists
+from plain_lists.lists import PlainLists
 
 
 def render(source):
