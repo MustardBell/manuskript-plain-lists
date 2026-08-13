@@ -4,7 +4,11 @@
   "version": "1.0.0",
   "api_version": 1,
   "project_formats": {"minimum": 0, "tested_through": 2},
-  "entry_point": "plugin:register",
+  "runtime": {
+    "kind": "python",
+    "module": "plugin",
+    "callable": "register"
+  },
   "description": "Renders lists written the way people write them, with 1) markers, as real HTML lists.",
   "author": "MustardBell",
   "homepage": "https://github.com/MustardBell/manuskript-plain-lists",
