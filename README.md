@@ -51,11 +51,12 @@ as it does of `a) Stay`. Supporting those means emitting `<ol type="a">`
 directly, which is a block processor rather than a preprocessor, and a
 different piece of work.
 
-## Requires
+## Compatibility
 
-Manuskript with plugin API version 1 and the `conversion_augmentation`
-contribution kind. No capabilities are requested: the plugin reads nothing,
-writes nothing, and holds no state.
+The plugin targets stable Manuskript Plugin API 1 and project formats 0–2;
+later project formats are tentatively allowed until they can be tested. It
+uses the `conversion_augmentation` contribution kind. No capabilities are
+requested: the plugin reads nothing, writes nothing, and holds no state.
 
 The route it augments — `text/markdown` to `text/html` — is declared in the
 contribution, not implied by the kind. The same mechanism would serve
